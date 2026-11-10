@@ -1,0 +1,53 @@
+# CV to ATS Format Converter
+
+Converts a curriculum (PDF / DOCX / ODT / DOC / TXT) into a format suitable
+for passing through Applicant Tracking Systems (ATS) filters.
+
+## What the script does:
+
+1. **Converts** the file to `.docx` using LibreOffice (headless) if the origin
+   is not a `.docx`.
+2. **Removes** tables, images, forms, textboxes, headers and footers,
+   and empty paragraphs.
+3. **Applies** ATS-readable standard font (Arial) and size 11 (titles in
+   bold, size 12).
+4. **Normalizes** text (removes extra spaces).
+5. **Saves** as `<name>_ats.docx` and generates a plain text version
+   `<name>_ats.txt`.
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+> Additionally, [LibreOffice](https://www.libreoffice.org/) must be installed
+> to convert PDF/ODT/DOC files.
+
+## Usage
+
+```bash
+python ats_cv_converter.py curriculum.pdf
+python ats_cv_converter.py curriculum.docx
+python ats_cv_converter.py curriculum.odt
+python ats_cv_converter.py curriculum.doc
+python ats_cv_converter.py curriculum.txt
+```
+
+Output files are generated alongside the original:
+
+- `curriculum_ats.docx` → Clean CV in Word format (no tables, images, etc.)
+- `curriculum_ats.txt` → Plain text version for direct ATS reading
+
+## Generated CV Features
+
+- No tables (ATS reads better continuous text blocks).
+- No images, charts or textboxes.
+- No headers/footers with data.
+- Standard font (Arial) and uniform font size.
+- Bold titles with standard style.
+
+## Note
+
+The textual content (experience, education, skills) is conserved; only
+structures that hinder automated ATS reading are removed.

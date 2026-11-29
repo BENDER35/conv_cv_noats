@@ -1,0 +1,66 @@
+# Didactic guide: CV to ATS Format Converter
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `ats_cv_converter.py` step by step, understand each option and verify the result.
+
+## Before you start
+
+Converts a curriculum (PDF / DOCX / ODT / DOC / TXT) into a format suitable for passing through Applicant Tracking Systems (ATS) filters.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/conv_cv_noats.git
+cd conv_cv_noats
+chmod +x ats_cv_converter.py
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./ats_cv_converter.py --help
+```
+
+## Step 3. Run a real case
+
+```bash
+pip install -r requirements.txt
+python ats_cv_converter.py curriculum.pdf
+python ats_cv_converter.py curriculum.docx
+python ats_cv_converter.py curriculum.odt
+python ats_cv_converter.py curriculum.doc
+python ats_cv_converter.py curriculum.txt
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x ats_cv_converter.py` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Converts a curriculum (PDF / DOCX / ODT / DOC / TXT) into a format suitable for passing through Applicant Tracking Systems (ATS) filters..

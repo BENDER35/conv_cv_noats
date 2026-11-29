@@ -1,0 +1,55 @@
+# CV to ATS Format Converter
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Converts a curriculum (PDF / DOCX / ODT / DOC / TXT) into a format suitable for passing through Applicant Tracking Systems (ATS) filters.
+
+## Main files
+
+- `ats_cv_converter.py`
+- `setup_remotes.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/conv_cv_noats.git
+cd conv_cv_noats
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+pip install -r requirements.txt
+python ats_cv_converter.py curriculum.pdf
+python ats_cv_converter.py curriculum.docx
+python ats_cv_converter.py curriculum.odt
+python ats_cv_converter.py curriculum.doc
+python ats_cv_converter.py curriculum.txt
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `conv_cv_noats`
+- GitLab: `BENDER_5000/conv_cv_noats`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.

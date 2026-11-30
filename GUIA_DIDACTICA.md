@@ -151,3 +151,9 @@ Significa que LibreOffice encontró un error durante la conversión. Verifique q
 
 ### P: ¿Qué hago si el script falla durante la conversión a PDF?
 **R:** Verifique que LibreOffice esté actualizado y que el archivo de entrada no esté dañado. Algunos documentos complejos pueden requerir ajustes manuales antes de la conversión.
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.

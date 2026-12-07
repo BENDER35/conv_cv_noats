@@ -1,4 +1,9 @@
-# CV to ATS Format Converter
+# Mirror Status
+- GitHub: https://github.com/BENDER35/conv_cv_noats
+- GitLab: https://gitlab.com/BENDER_5000/conv_cv_noats
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Converts a curriculum (PDF / DOCX / ODT / DOC / TXT) into a format suitable
 for passing through Applicant Tracking Systems (ATS) filters.

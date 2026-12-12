@@ -101,3 +101,20 @@ $env:GH_TOKEN = "tu-token-de-github"
 ```
 
 Los repositorios de destino ya vienen configurados en `mirror.json`; también puedes indicarlos con `--repo=owner/name.git`.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`ats_cv_converter.py`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/conv-cv-noats.cmd` / `windows/conv-cv-noats.ps1` | `powershell -ExecutionPolicy Bypass -File windows\conv-cv-noats.ps1 --list` · `windows\conv-cv-noats.cmd` |
+| Android (APK) | `android/conv-cv-noats.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/conv-cv-noats.sh` | `bash termux/conv-cv-noats.sh --install` · `bash termux/conv-cv-noats.sh --list` · `bash termux/conv-cv-noats.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/conv_cv_noats · GitLab: https://gitlab.com/BENDER_5000/conv_cv_noats
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
